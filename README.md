@@ -1,7 +1,7 @@
 <h1 align="center">
   Hey there! 👋 I'm <span style="color:#00bfff">Sayed Ayman</span>
   <br>
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&duration=4000&pause=1000&color=00FFC6&center=true&vCenter=true&width=435&lines=Network+Security%5BIT-Specialist%5D;System+Admistrator"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&duration=4000&pause=1000&color=00FFC6&center=true&vCenter=true&width=435&lines=Network+Security+%5B+IT-Specialist+%5D;System+Admistrator"/>
 </h1>
 
 <p align="center">
@@ -26,7 +26,7 @@
 - 🎓 Certified through Cisco Networking Academy
 - 🛡️ Solving cybersecurity rooms on TryHackMe
 <p align="center">
-  <a href="https://tryhackme.com/p/e.auwk1911" target="_blank">
+  <a href="https://tryhackme.com/p/Xseka10X" target="_blank">
     <img src="https://img.shields.io/badge/TryHackMe-%20Cybersecurity%20Labs-E93E30?style=for-the-badge&logo=tryhackme&logoColor=white"/>
   </a>
   
@@ -45,10 +45,10 @@
   <a href="https://api.whatsapp.com/send/?phone=201095463272&text&type=phone_number&app_absent=0" target="_blank">
     <img src="https://img.shields.io/badge/Whatsapp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
-  <a href="https://www.instagram.com/sayed_x_ayman/" target="_blank">
+  <a href="https://www.instagram.com/Xseka10X/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
-  <a href="https://www.facebook.com/profile.php?id=100014948612662" target="_blank">
+  <a href="https://www.facebook.com/Xseka10X" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
   </a>
   <a href="https://x.com/SayedAyman92?t=UUgBFCgV9z0hEcUNIeMAvw&s=08" target="_blank">
