@@ -87,6 +87,21 @@
 | **Red Hat System Administration I**| ![RHSA‑Cert](https://github.com/seka10/seka10/blob/main/PNG/RedHatSystem.png) | [View PDF](https://github.com/seka10/seka10/blob/main/certification/redhat%20certifications%20-%20EN.pdf) | [Mahara‑Tech](https://maharatech.gov.eg/) |
 | **Basics of cyber Security**| ![CCN‑Cert](https://github.com/seka10/seka10/blob/main/PNG/Edraak%20Basics%20of%20cyber%20Security.png ) | [View PDF]( https://github.com/seka10/seka10/blob/main/certification/Course_Certificate_EDRAAK_Basics_of_cyber_Security.pdf ) | [ EDRAAK ]( https://www.edraak.org/ ) |
 -->
+
+# 📊 GitHub Stats:
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://github-readme-stats.shion.dev/api?username=Xseka10X&theme=dark&hide_border=true" width="420"/></td>
+    <td align="center"><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Xseka10X&theme=dark&hide_border=true&layout=compact" width="420"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://streak-stats.demolab.com/?user=Xseka10X&theme=dark&hide_border=true" width="420"/></td>
+   <!-- <td align="center"><img src="https://github-profile-trophy.vercel.app/?username=Xseka10X&theme=dark&row=1&column=4" width="420"/></td>-->
+  </tr>
+</table>
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Xseka10X&theme=default&no-frame=true&no-bg=true&margin-w=4)
+
 ## 🗂️ Project Timeline
 ```mermaid
   %% Mermaid Timeline
