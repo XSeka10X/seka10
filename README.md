@@ -5,7 +5,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=seka10&label=Profile%20views&color=0e75b6&style=flat" alt="seka10" />
+  <img src="https://komarev.com/ghpvc/?username=seka10&label=Profile%20views&color=0e75b6&style=flat" alt="Xseka10X" />
 </p>
 
 ---
@@ -14,17 +14,17 @@
 - 🛡️ IT and Network Security, around 4 years in IT support 
 - 🧠 CEH v13, CompTIA Security+, CCNA, MCSA, AZ-900, SC-900
 - 🖥️ Windows Server, Active Directory (DNS/DHCP/GPO), Microsoft 365, Entra ID, VMware vSphere, Veeam, FortiGate
-- 🔍 OSINT, TryHackMe Junior Penetration Tester, #5 globally on ASECURITY
+- 🔍 OSINT, TryHackMe Junior Penetration Tester, #5 globally on ASECURITY in 2026
 - 📚 Currently studying SC-200 and SC-300
+- 🛡️ Solving cybersecurity rooms on TryHackMe
 - 💬 Ask me about networking, Active Directory, or security operations
 - 📬 sayedayman.info@gmail.com
+
 ---
 
 ## 🛡️ Profiles & Certifications
 
-- 🧩 Practicing algorithms on HackerRank
-- 🎓 Certified through Cisco Networking Academy
-- 🛡️ Solving cybersecurity rooms on TryHackMe
+-
 <p align="center">
   <a href="https://tryhackme.com/p/Xseka10X" target="_blank">
     <img src="https://img.shields.io/badge/TryHackMe-%20Cybersecurity%20Labs-E93E30?style=for-the-badge&logo=tryhackme&logoColor=white"/>
@@ -96,7 +96,7 @@
   </tr>
   <tr>
     <td align="center"><img src="https://streak-stats.demolab.com/?user=Xseka10X&theme=dark&hide_border=true" width="420"/></td>
-   <!-- <td align="center"><img src="https://github-profile-trophy.vercel.app/?username=Xseka10X&theme=dark&row=1&column=4" width="420"/></td>-->
+   <td align="center"><img src="https://github-profile-trophy.vercel.app/?username=Xseka10X&theme=dark&row=1&column=4" width="420"/></td>
   </tr>
 </table>
 ## 🏆 GitHub Trophies
