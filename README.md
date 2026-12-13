@@ -96,11 +96,8 @@
   </tr>
   <tr>
     <td align="center"><img src="https://streak-stats.demolab.com/?user=Xseka10X&theme=dark&hide_border=true" width="420"/></td>
-   <td align="center"><img src="https://github-profile-trophy.vercel.app/?username=Xseka10X&theme=dark&row=1&column=4" width="420"/></td>
-  </tr>
+     </tr>
 </table>
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Xseka10X&theme=default&no-frame=true&no-bg=true&margin-w=4)
 
 ## 🗂️ Project Timeline
 ```mermaid
